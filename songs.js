@@ -158,7 +158,7 @@ window.SONGS = [
     "compositor": "",
     "descricao": "[Ainda sem lore e link do vídeo de origem]",
     "videoFonte": "",
-    "letra": "Oh meu!\n\nHomens fortes de verdade\nSe reúnem toda sexta\nPra fumar tabaco e beber cerveja e louvar ao Senhor\nCom suas vozes graves\nMacho, até debaixo de outro..\nMacho, para cantar como um..\nMacho, e comer carne de macho\n\nHomens fortes de verdade\nQue não aceitam colacho\nBebem cerveja e fumam tabaco\nSão machos até debaixo de outro macho\nMacho, até debaixo de outro..\nMacho, para louvar como um..\nMacho, no banheiros com outros..\nMachos\n\n[Solo de guitarra]\n\nHomens fortes de verdade\nQue não aceitam colacho\nBebem cerveja e fumam tabaco\nSão machos até debaixo de outro macho\nMacho, até debaixo de outro..\nMacho, para louvar como um..\nMacho, no banheiros com outros..\nMachos\n\nMachos\nMachos\nOh machos",
+    "letra": "Oh meu!\n\nHomens fortes de verdade\nSe reúnem toda sexta\nPra fumar tabaco e beber cerveja e louvar ao Senhor\nCom suas vozes graves\nMacho, até debaixo de outro..\nMacho, para cantar como um..\nMacho, e comer carne de macho\n\nHomens fortes de verdade\nQue não aceitam esculacho\nBebem cerveja e fumam tabaco\nSão machos até debaixo de outro macho\nMacho, até debaixo de outro..\nMacho, para louvar como um..\nMacho, no banheiros com outros..\nMachos\n\n[Solo de guitarra]\n\nHomens fortes de verdade\nQue não aceitam esculacho\nBebem cerveja e fumam tabaco\nSão machos até debaixo de outro macho\nMacho, até debaixo de outro..\nMacho, para louvar como um..\nMacho, no banheiros com outros..\nMachos\n\nMachos\nMachos\nOh machos",
     "audio": "assets/audio/18.mp3"
   },
   {
